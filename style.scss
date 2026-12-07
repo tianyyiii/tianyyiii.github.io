@@ -99,6 +99,44 @@ span.highlight {
   background-color: #ffffd0;
 }
 
+/*****************************************/
+/* INTRO (typography from andyzeng.github.io) */
+/*****************************************/
+#intro,
+#intro td,
+#intro p,
+#intro a {
+  font-family: 'Asap', roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5em;
+  color: #150c21;
+}
+
+#intro h1 {
+  font-family: 'Asap', roboto, sans-serif;
+  font-size: 2.4em;
+  line-height: 2.4em;
+  font-weight: 500;
+  color: #150c21;
+  text-align: left;
+  margin: 0;
+}
+
+#intro p {
+  margin: 0 0 1em 0;
+}
+
+#intro a {
+  color: rgb(20, 110, 190);
+  text-decoration: none;
+}
+
+#intro a:focus,
+#intro a:hover {
+  color: rgb(20, 110, 190);
+  text-decoration: underline;
+}
+
 // Settled on moving the import of syntax highlighting to the bottom of the CSS
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 //@import "highlights";
