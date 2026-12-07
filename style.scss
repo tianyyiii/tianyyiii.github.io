@@ -172,6 +172,12 @@ span.highlight {
   font-weight: 600;
 }
 
+#research sup {
+  font-size: 0.75em;
+  line-height: 0;
+  vertical-align: super;
+}
+
 #research .venue {
   font-style: italic;
   color: #a0a8b0;

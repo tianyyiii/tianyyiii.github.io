@@ -73,15 +73,15 @@
               {% for pub in site.data.publications %}
               <div class="publication">
                 <h3>{% if pub.link %}<a href="{{ pub.link }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
-                <p class="authors">{{ pub.authors | replace: "Tianyi Chen", "<strong>Tianyi Chen</strong>" }}</p>
-                {% if pub.venue %}<p class="venue">{{ pub.venue }}</p>{% endif %}
+                {% assign authors = pub.authors | replace: "∗", "*" %}
+                {% assign equal = false %}{% if authors contains "*" %}{% assign equal = true %}{% endif %}
+                <p class="authors">{{ authors | replace: "Tianyi Chen", "<strong>Tianyi Chen</strong>" | replace: "*", "<sup>*</sup>" }}</p>
+                {% if pub.venue or equal %}<p class="venue">{{ pub.venue }}{% if pub.venue and equal %} &nbsp;&middot;&nbsp; {% endif %}{% if equal %}<sup>*</sup>equal contribution{% endif %}</p>{% endif %}
               </div>
               {% endfor %}
             </td>
           </tr>
         </table>
-        <br>
-        <br>
         <br>
         
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">

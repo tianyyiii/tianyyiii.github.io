@@ -4,23 +4,46 @@
 #
 # - title: "Paper Title"
 #   authors: "First Author, Tianyi Chen, Last Author"   # "Tianyi Chen" is bolded automatically
+#                                                       # co-first authors: "Author A*, Tianyi Chen*, ..." (adds "*equal contribution")
 #   venue: "ICML 2025"                                  # optional, delete the line if none
 #   link: "https://arxiv.org/abs/xxxx.xxxxx"            # optional, makes the title clickable
 
-- title: "UniInsertion: A Unified Model-based Insertion Skill Learning via Differentiable Physics-based Simulation"
-  authors: "Chenrui Tie, Wang Debang, Gaurav Chaudhary, Weikun Peng, Tianyi Chen, Gang Yang, Yao Mu, Lin Shao"
-  venue: "Under review"
+- title: "Probability Measure Gradient Flows for Diffusion-Based Amortized Optimization"
+  authors: "Tianyi Chen, Augustinos D Saravanos, Chuchu Fan, Kai Wang"
+  link: "https://openreview.net/forum?id=FtpY3WzkCB"
 
-- title: "Grasping Points Discovery for Cloth Manipulation via Differentiable Physics-based Simulation"
-  authors: "Chen Yu, Gang Yang, Ce Hao, Tianyi Chen, Peng Weikun, Tao Du, Lin Shao"
-  venue: "Under review"
-  link: "https://sites.google.com/view/cloth-grasping"
+- title: "Early Prediction of Pediatric ICU Transfer: A Comparative Study of Tabular and Time Series Machine Learning Models"
+  authors: "Tianyi Chen, Zenghui Sun, Himadri Pandey, Soumil Sahu, Wayne Liang, Justin Long, Mark Mai, Naveen Muthu, Gian-Gabriel P. Garcia, Kai Wang"
 
-- title: "A Novel Evaluation Framework for Image Inpainting via Multi-Pass Self-Consistency"
-  authors: "Tianyi Chen, Jianfu Zhang, Yan Hong, Liqing Zhang"
-  venue: "Under review"
+- title: "FlowRL: A Taxonomy and Modular Framework for Reinforcement Learning with Diffusion Policies"
+  authors: "Chenxiao Gao, Edward Chen, Tianyi Chen, Bo Dai"
+  link: "https://arxiv.org/abs/2603.27450"
+
+- title: "One-Step Flow Policy Mirror Descent"
+  authors: "Tianyi Chen, Haitong Ma, Na Li, Kai Wang, Bo Dai"
+  link: "https://arxiv.org/abs/2507.23675"
+
+- title: "Primal-Dual Spectral Representation for Off-policy Evaluation"
+  authors: "Yang Hu∗, Tianyi Chen∗, Na Li, Kai Wang, Bo Dai"
+  venue: "AISTATS 2025"
+  link: "https://arxiv.org/abs/2410.17538"
+
+- title: "Efficient Online Reinforcement Learning for Diffusion Policy"
+  authors: "Haitong Ma, Tianyi Chen, Kai Wang, Na Li, Bo Dai"
+  venue: "ICML 2025"
+  link: "https://arxiv.org/abs/2502.00361"
+
+- title: "Assessing Image Inpainting via Re-Inpainting Self-Consistency Evaluation"
+  authors: "Tianyi Chen, Jianfu Zhang, Yan Hong, Yiyi Zhang, Liqing Zhang"
+  venue: "CIKM 2024"
+  link: "https://arxiv.org/abs/2405.16263"
+
+- title: "ManiFoundation Model for General-Purpose Robotic Manipulation of Contact Synthesis with Arbitrary Objects and Robots"
+  authors: "Zhixuan Xu, Chongkai Gao, Zixuan Liu, Gang Yang, Chenrui Tie, Haozhuo Zheng, Haoyu Zhou, Weikun Peng, Debang Wang, Tianyi Chen, Zhouliang Yu, Lin Shao"
+  venue: "IROS Oral 2024"
+  link: "https://arxiv.org/abs/2405.06964"
 
 - title: "LinSATNet: The Positive Linear Satisfiability Neural Networks"
   authors: "Runzhong Wang, Yunhao Zhang, Ziao Guo, Tianyi Chen, Xiaokang Yang, Junchi Yan"
   venue: "ICML 2023"
-  link: "https://github.com/Thinklab-SJTU/LinSATNet"
+  link: "https://arxiv.org/abs/2407.13917"
