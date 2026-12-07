@@ -137,6 +137,57 @@ span.highlight {
   text-decoration: underline;
 }
 
+/*****************************************/
+/* RESEARCH list (fed by _data/publications.yml) */
+/*****************************************/
+#research,
+#research td,
+#research p,
+#research a,
+#research strong {
+  font-family: 'Asap', roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5em;
+  color: #150c21;
+}
+
+#research .publication {
+  margin-bottom: 1.25em;
+}
+
+#research h3 {
+  display: block;
+  font-family: 'Asap', roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5em;
+  font-weight: 500;
+  margin: 0;
+}
+
+#research p {
+  margin: 0;
+}
+
+#research strong {
+  font-weight: 600;
+}
+
+#research .venue {
+  font-style: italic;
+  color: #a0a8b0;
+}
+
+#research a {
+  color: rgb(20, 110, 190);
+  text-decoration: none;
+}
+
+#research a:focus,
+#research a:hover {
+  color: rgb(20, 110, 190);
+  text-decoration: underline;
+}
+
 /* Portrait scaled (not cropped) with rounded corners; top margin clears the h1
    (2.4em font x 2.4 line-height) so the photo lines up with the first paragraph. */
 #intro-image {

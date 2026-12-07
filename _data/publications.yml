@@ -1,0 +1,26 @@
+# Publications shown in the Research section, in the order listed (top = first).
+#
+# Copy this block for each paper:
+#
+# - title: "Paper Title"
+#   authors: "First Author, Tianyi Chen, Last Author"   # "Tianyi Chen" is bolded automatically
+#   venue: "ICML 2025"                                  # optional, delete the line if none
+#   link: "https://arxiv.org/abs/xxxx.xxxxx"            # optional, makes the title clickable
+
+- title: "UniInsertion: A Unified Model-based Insertion Skill Learning via Differentiable Physics-based Simulation"
+  authors: "Chenrui Tie, Wang Debang, Gaurav Chaudhary, Weikun Peng, Tianyi Chen, Gang Yang, Yao Mu, Lin Shao"
+  venue: "Under review"
+
+- title: "Grasping Points Discovery for Cloth Manipulation via Differentiable Physics-based Simulation"
+  authors: "Chen Yu, Gang Yang, Ce Hao, Tianyi Chen, Peng Weikun, Tao Du, Lin Shao"
+  venue: "Under review"
+  link: "https://sites.google.com/view/cloth-grasping"
+
+- title: "A Novel Evaluation Framework for Image Inpainting via Multi-Pass Self-Consistency"
+  authors: "Tianyi Chen, Jianfu Zhang, Yan Hong, Liqing Zhang"
+  venue: "Under review"
+
+- title: "LinSATNet: The Positive Linear Satisfiability Neural Networks"
+  authors: "Runzhong Wang, Yunhao Zhang, Ziao Guo, Tianyi Chen, Xiaokang Yang, Junchi Yan"
+  venue: "ICML 2023"
+  link: "https://github.com/Thinklab-SJTU/LinSATNet"
