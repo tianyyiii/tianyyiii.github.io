@@ -20,6 +20,8 @@
 
   <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+  <link rel="icon" href="{{ site.baseurl }}/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="{{ site.baseurl }}/apple-touch-icon.png">
   <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,7 +78,7 @@
                 {% assign authors = pub.authors | replace: "∗", "*" %}
                 {% assign equal = false %}{% if authors contains "*" %}{% assign equal = true %}{% endif %}
                 <p class="authors">{{ authors | replace: "Tianyi Chen", "<strong>Tianyi Chen</strong>" | replace: "*", "<sup>*</sup>" }}</p>
-                {% if pub.venue or equal %}<p class="venue">{{ pub.venue }}{% if pub.venue and equal %} &nbsp;&middot;&nbsp; {% endif %}{% if equal %}<sup>*</sup>equal contribution{% endif %}</p>{% endif %}
+                {% if pub.venue or equal %}<p class="venue">{{ pub.venue }}{% if pub.venue and equal %}&nbsp;&nbsp;&nbsp;{% endif %}{% if equal %}<sup>*</sup>equal contribution{% endif %}</p>{% endif %}
               </div>
               {% endfor %}
             </td>

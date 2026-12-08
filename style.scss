@@ -198,10 +198,11 @@ p.credit a:hover {
   font-weight: 600;
 }
 
+/* The asterisk glyph already sits high, so keep it on the baseline. */
 #research sup {
   font-size: 1em;
   line-height: 0;
-  vertical-align: super;
+  vertical-align: baseline;
 }
 
 #research .venue {
