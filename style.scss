@@ -137,6 +137,32 @@ span.highlight {
   text-decoration: underline;
 }
 
+/* Section headings ("Research") */
+h2.section-title {
+  font-family: 'Asap', roboto, sans-serif;
+  font-weight: 500;
+  color: #150c21;
+}
+
+/* Footer credit line */
+p.credit,
+p.credit a {
+  font-family: 'Asap', roboto, sans-serif;
+  font-size: 13px;
+  text-align: center;
+  color: #a0a8b0;
+}
+
+p.credit a {
+  color: rgb(20, 110, 190);
+}
+
+p.credit a:focus,
+p.credit a:hover {
+  color: rgb(20, 110, 190);
+  text-decoration: underline;
+}
+
 /*****************************************/
 /* RESEARCH list (fed by _data/publications.yml) */
 /*****************************************/
@@ -173,7 +199,7 @@ span.highlight {
 }
 
 #research sup {
-  font-size: 0.75em;
+  font-size: 1em;
   line-height: 0;
   vertical-align: super;
 }
