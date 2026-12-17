@@ -8,15 +8,17 @@
 #   venue: "ICML 2025"                                  # optional, delete the line if none
 #   link: "https://arxiv.org/abs/xxxx.xxxxx"            # optional, makes the title clickable
 
-- title: "Probability Measure Gradient Flows for Diffusion-Based Amortized Optimization"
-  authors: "Tianyi Chen, Augustinos D Saravanos, Chuchu Fan, Kai Wang"
-  link: "https://openreview.net/forum?id=FtpY3WzkCB"
-
 - title: "Early Prediction of Pediatric ICU Transfer: A Comparative Study of Tabular and Time Series Machine Learning Models"
   authors: "Tianyi Chen, Zenghui Sun, Himadri Pandey, Soumil Sahu, Wayne Liang, Justin Long, Mark Mai, Naveen Muthu, Gian-Gabriel P. Garcia, Kai Wang"
 
+- title: "Probability Measure Gradient Flows for Diffusion-Based Amortized Optimization"
+  authors: "Tianyi Chen, Augustinos D Saravanos, Chuchu Fan, Kai Wang"
+  venue: "ICLR 2027"
+  link: "https://openreview.net/forum?id=FtpY3WzkCB"
+
 - title: "FlowRL: A Taxonomy and Modular Framework for Reinforcement Learning with Diffusion Policies"
   authors: "Chenxiao Gao, Edward Chen, Tianyi Chen, Bo Dai"
+  venue: "RLC 2026"
   link: "https://arxiv.org/abs/2603.27450"
 
 - title: "One-Step Flow Policy Mirror Descent"
